@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projecte aula: GitHub Actions + Docker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <section class="hero">
+      <p class="tag">Projecte de demostració</p>
+      <h1>GitHub Actions + Docker + Nginx</h1>
+      <p class="intro">
+        Aquesta web es publica dins d'una imatge Docker cada vegada que es fa push al repositori.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Què fa aquest repositori?</h2>
+      <ul>
+        <li>Guarda el codi d'una web estàtica senzilla.</li>
+        <li>Construeix una imatge Docker amb Nginx.</li>
+        <li>Publica la imatge automàticament amb GitHub Actions.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Flux de treball</h2>
+      <ol>
+        <li>Fes canvis al repositori.</li>
+        <li>Fes push a la branca principal.</li>
+        <li>GitHub Actions construeix la nova imatge.</li>
+        <li>La imatge queda disponible a Docker Hub.</li>
+      </ol>
+    </section>
+
+    <footer class="footer">
+      <p>Exemple docent per a treballar CI/CD a l'aula.</p>
+    </footer>
+  </main>
+</body>
+</html>
